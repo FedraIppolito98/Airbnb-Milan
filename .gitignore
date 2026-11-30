@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# Raw data (download it, see data/README.md)
+data/*
+!data/README.md
+!data/nil_crosswalk.csv
+
+# Generated
+outputs/
+crosswalk_geometric.csv
