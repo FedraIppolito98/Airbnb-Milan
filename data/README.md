@@ -8,9 +8,7 @@ Raw data is not committed. Download it into this folder.
 | `calendar.csv.gz` | same page ("Detailed Calendar Data") | optional revenue estimate only |
 | `ds27_pop_sto_quartiere.csv` | [City of Milan open data](https://dati.comune.milano.it) (historical resident population by NIL, dataset ds27) | residents per NIL |
 
-**Snapshot used for the published results:** TODO: add the Inside Airbnb scrape date
-(shown on the Inside Airbnb page for Milan). Results change between snapshots, so
-numbers will not match the README exactly on a different one.
+**Snapshot used for the published results:** Inside Airbnb scrape of 25 June - 3 July 2026.
 
 ## Committed: `nil_crosswalk.csv`
 
