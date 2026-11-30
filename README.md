@@ -32,6 +32,16 @@ These numbers come from the original notebook run. The code here reproduces them
 run on the same snapshot; the tests check the logic on synthetic data
 (see [Testing](#testing)).
 
+## Figures
+
+![Host share vs listing share](figures/concentration_by_band.png)
+
+![Large-host share by neighbourhood](figures/large_host_share_by_nil.png)
+
+![Centre vs periphery](figures/centre_vs_periphery.png)
+
+![Largest host accounts](figures/top_operators.png)
+
 ## Method
 
 1. Keep `Entire home/apt` listings.
