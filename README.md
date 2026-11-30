@@ -34,13 +34,13 @@ run on the same snapshot; the tests check the logic on synthetic data
 
 ## Figures
 
-![Host share vs listing share](figures/concentration_by_band.png)
+![Host share vs listing share](figures/figures/concentration_by_band.png)
 
-![Large-host share by neighbourhood](figures/large_host_share_by_nil.png)
+![Large-host share by neighbourhood](figures/figures/large_host_share_by_nil.png)
 
-![Centre vs periphery](figures/centre_vs_periphery.png)
+![Centre vs periphery](figures/figures/centre_vs_periphery.png)
 
-![Largest host accounts](figures/top_operators.png)
+![Largest host accounts](figures/figures/top_operators.png)
 
 ## Method
 
