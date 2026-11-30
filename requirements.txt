@@ -1,0 +1,7 @@
+pandas>=2.0
+matplotlib>=3.7
+numpy>=1.24
+# only to rebuild/verify the NIL crosswalk spatially (milan_airbnb/nil_crosswalk_geometric.py):
+# geopandas>=0.14
+# tests:
+# pytest>=7

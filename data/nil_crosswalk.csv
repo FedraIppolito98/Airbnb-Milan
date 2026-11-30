@@ -1,0 +1,89 @@
+airbnb_neighbourhood,comune_nil,match_type,confidence,review_flag,note
+ADRIANO,Adriano,direct,high,,Direct name match.
+AFFORI,Affori,direct,high,,Direct name match.
+BAGGIO,Baggio - Q.re degli Olmi - Q.re Valsesia,merged,high,,Several legacy areas merged into one current NIL.
+BANDE NERE,Bande Nere,direct,high,,Direct name match.
+BARONA,Barona,direct,high,,Direct name match.
+BICOCCA,Bicocca,direct,high,,Direct name match.
+BOVISA,Bovisa,direct,high,,Direct name match.
+BOVISASCA,Bovisasca,direct,high,,Direct name match.
+BRERA,Brera,direct,high,,Direct name match.
+BRUZZANO,Bruzzano,direct,high,,Direct name match.
+BUENOS AIRES - VENEZIA,Buenos Aires - Porta Venezia - Porta Monforte,merged,high,,Several legacy areas merged into one current NIL.
+CANTALUPA,Cantalupa,direct,high,,Direct name match.
+CASCINA TRIULZA - EXPO,Cascina Merlata,adjacent,low,,Matched by geographic proximity only; verify spatially.
+CENTRALE,Stazione Centrale - Ponte Seveso,renamed,medium,,"Same area, renamed or partly renamed."
+CHIARAVALLE,Chiaravalle,direct,high,,Direct name match.
+CITTA' STUDI,Citta' studi,direct,high,,Direct name match.
+COMASINA,Comasina,direct,high,,Direct name match.
+CORSICA,Corsica,direct,high,,Direct name match.
+DE ANGELI - MONTE ROSA,De Angeli - Monte Rosa,direct,high,,Direct name match.
+DERGANO,Dergano,direct,high,,Direct name match.
+DUOMO,Duomo,direct,high,,Direct name match.
+EX OM - MORIVIONE,Morivione,renamed,high,,"Same area, renamed or partly renamed."
+FARINI,Farini,direct,high,,Direct name match.
+FIGINO,Figino,direct,high,,Direct name match.
+FORZE ARMATE,Forze Armate,direct,high,,Direct name match.
+GALLARATESE,Q.re Gallaratese - Q.re San Leonardo - Lampugnano,merged,high,,Several legacy areas merged into one current NIL.
+GARIBALDI REPUBBLICA,Porta Garibaldi - Porta Nuova,renamed,medium,,"Same area, renamed or partly renamed."
+GHISOLFA,Ghisolfa,direct,high,,Direct name match.
+GIAMBELLINO,Giambellino,direct,high,,Direct name match.
+GIARDINI PORTA VENEZIA,Giardini P.ta Venezia,direct,high,,Direct name match.
+GRATOSOGLIO - TICINELLO,Gratosoglio - Q.re Missaglia - Q.re Terrazze,merged,medium,,Several legacy areas merged into one current NIL.
+GRECO,Greco - Segnano,merged,high,,Several legacy areas merged into one current NIL.
+GUASTALLA,Guastalla,direct,high,,Direct name match.
+ISOLA,Isola,direct,high,,Direct name match.
+LAMBRATE,Lambrate - Ortica,merged,medium,,Several legacy areas merged into one current NIL.
+LODI - CORVETTO,Lodi - Corvetto,direct,high,,Direct name match.
+LORENTEGGIO,Lorenteggio,direct,high,,Direct name match.
+LORETO,Loreto - Casoretto - NoLo,merged,high,,Several legacy areas merged into one current NIL.
+MACIACHINI - MAGGIOLINA,Maciachini - Maggiolina,direct,high,,Direct name match.
+MAGENTA - S. VITTORE,Magenta - S.Vittore,direct,high,,Direct name match.
+MAGGIORE - MUSOCCO,Maggiore - Musocco - Certosa,merged,high,,Several legacy areas merged into one current NIL.
+MECENATE,Taliedo - Morsenchio - Q.re Forlanini,adjacent,low,,Matched by geographic proximity only; verify spatially.
+MUGGIANO,Muggiano,direct,high,,Direct name match.
+NAVIGLI,Porta Ticinese - Conchetta,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'Porta Ticinese - Conca del Naviglio'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+NIGUARDA - CA' GRANDA,Niguarda - Ca' Granda - Prato Centenaro - Q.re Fulvio Testi,merged,high,,Several legacy areas merged into one current NIL.
+ORTOMERCATO,Ortomercato,direct,high,,Direct name match.
+PADOVA,Padova - Turro - Crescenzago,merged,high,,Several legacy areas merged into one current NIL.
+PAGANO,Pagano,direct,high,,Direct name match.
+PARCO AGRICOLO SUD,,excluded,n/a,,Excluded from the analysis by the author (no reliable counterpart).
+PARCO BOSCO IN CITT,Parco Bosco in citta',direct,high,,Direct name match.
+PARCO DEI NAVIGLI,Parco dei Navigli,direct,high,,Direct name match.
+PARCO DELLE ABBAZIE,Parco delle Abbazie,direct,high,,Direct name match.
+PARCO FORLANINI - ORTICA,Parco Forlanini - Cavriano,possible_split,low,,Possible split between current NILs; verify spatially.
+PARCO LAMBRO - CIMIANO,Cimiano - Rottole - Q.re Feltre,renamed,medium,,"Same area, renamed or partly renamed."
+PARCO MONLUE' - PONTE LAMBRO,Monlue' - Ponte Lambro,renamed,high,,"Same area, renamed or partly renamed."
+PARCO NORD,Parco Nord,direct,high,,Direct name match.
+PARCO SEMPIONE,Parco Sempione,direct,high,,Direct name match.
+PORTA ROMANA,Pta Romana,direct,high,,Direct name match.
+PORTELLO,Portello,direct,high,,Direct name match.
+QT 8,QT 8,direct,high,,Direct name match.
+QUARTO CAGNINO,Quarto Cagnino,direct,high,,Direct name match.
+QUARTO OGGIARO,Quarto Oggiaro - Vialba - Musocco,merged,high,,Several legacy areas merged into one current NIL.
+QUINTO ROMANO,Quinto Romano,direct,high,,Direct name match.
+QUINTOSOLE,Quintosole,direct,high,,Direct name match.
+RIPAMONTI,Vigentino - Q.re Fatima,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'Porta Vigentina - Porta Lodovica'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+ROGOREDO,Rogoredo - Santa Giulia,merged,high,,Several legacy areas merged into one current NIL.
+RONCHETTO DELLE RANE,Ronchetto delle Rane,direct,high,,Direct name match.
+RONCHETTO SUL NAVIGLIO,Ronchetto sul Naviglio - Q.re Lodovico il Moro,merged,high,,Several legacy areas merged into one current NIL.
+S. CRISTOFORO,Moncucco - San Cristoforo,merged,high,,Several legacy areas merged into one current NIL.
+S. SIRO,Stadio - Ippodromi,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'San Siro'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+SACCO,Roserio,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'Quarto Oggiaro - Vialba - Musocco'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+SARPI,Sarpi,direct,high,,Direct name match.
+SCALO ROMANA,Scalo Romana,direct,high,,Direct name match.
+SELINUNTE,San Siro,author_decision,medium,,Assigned by the author's judgement.
+STADERA,Stadera - Chiesa Rossa - Q.re Torretta - Conca Fallata,merged,high,,Several legacy areas merged into one current NIL.
+STEPHENSON,Stephenson,direct,high,,Direct name match.
+TIBALDI,Tibaldi,direct,high,,Direct name match.
+TICINESE,Porta Ticinese - Conca del Naviglio,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'Porta Ticinese - Conchetta'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+TORTONA,Porta Genova,renamed,medium,,"Same area, renamed or partly renamed."
+TRE TORRI,Tre Torri,direct,high,,Direct name match.
+TRENNO,Trenno,direct,high,,Direct name match.
+TRIULZO SUPERIORE,Triulzo Superiore,direct,high,,Direct name match.
+UMBRIA - MOLISE,Umbria - Molise - Calvairate,merged,high,,Several legacy areas merged into one current NIL.
+VIALE MONZA,Gorla - Precotto,needs_review,low,conflicting_drafts,An earlier draft mapped this area to 'Padova - Turro - Crescenzago'. Verify with the geometric join (milan_airbnb/nil_crosswalk_geometric.py).
+VIGENTINA,Porta Vigentina - Porta Lodovica,renamed,medium,,"Same area, renamed or partly renamed."
+VILLAPIZZONE,Villapizzone - Cagnola - Boldinasco,merged,high,,Several legacy areas merged into one current NIL.
+WASHINGTON,Porta Magenta,adjacent,low,,Matched by geographic proximity only; verify spatially.
+XXII MARZO,XXII Marzo,direct,high,,Direct name match.
