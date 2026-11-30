@@ -28,9 +28,8 @@ On the Inside Airbnb snapshot used for the published post (see [`data/README.md`
   (52.2 %) and Brera (48.3 %), but it is also high in some
   peripheral neighbourhoods with few listings.
 
-These numbers come from the original notebook run. The code here reproduces them when
-run on the same snapshot; the tests check the logic on synthetic data
-(see [Testing](#testing)).
+These numbers were reproduced by running `run_analysis.py` on the Inside Airbnb snapshot used for the post (scraped 25 June - 3 July 2026); 
+the tests check the logic on synthetic data (see [Testing](#testing)).
 
 ## Figures
 
@@ -123,3 +122,7 @@ stay visible rather than disappear), and an end-to-end run of `run_analysis.py`.
 
 Code: MIT, see [`LICENSE`](LICENSE). Check the terms of Inside Airbnb and the City of
 Milan open data before redistributing the source data.
+
+## Credits
+
+Analysis, methodology and interpretation by Fedra Ippolito. Code, tests and documentation developed with AI assistance.
