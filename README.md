@@ -18,14 +18,14 @@ On the Inside Airbnb snapshot used for the published post (see [`data/README.md`
 | Small hosts (1-2 listings) | 89.2 % (9,342 accounts) | 45.0 % |
 | Large hosts (>10 listings) | 2.6 % (268 accounts) | 39.6 % |
 
-- Small hosts are about 34 times more numerous than large hosts, yet together run
-  about as many listings.
+- Small hosts are almost 35 times more numerous than large hosts (9,342 vs 268 accounts), 
+  yet together run a comparable share of listings (45.0 % vs 39.6 %).
 - Large hosts run 39.6 % of Milan's entire homes. The Politecnico di Torino report
   *"Chi gestisce davvero il mercato Airbnb?"* (2025, 2024 data) puts the national
   figure at about 25 %, using the same host-size thresholds.
 - The two largest accounts run 481 and 473 entire-home listings.
 - Large-host share is highest in Duomo (60.7 %), Guastalla (52.9 %), Magenta - S.Vittore
-  (52.2 %), Brera (48.3 %) and XXII Marzo (46.1 %), but it is also high in some
+  (52.2 %) and Brera (48.3 %), but it is also high in some
   peripheral neighbourhoods with few listings.
 
 These numbers come from the original notebook run. The code here reproduces them when
